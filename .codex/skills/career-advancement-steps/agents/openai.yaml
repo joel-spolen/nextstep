@@ -1,0 +1,4 @@
+interface:
+  display_name: "Career Advancement Steps"
+  short_description: "Turn recent work evidence into career moves"
+  default_prompt: "Use $career-advancement-steps to generate my next concrete career-advancement steps."

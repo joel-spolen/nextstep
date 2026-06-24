@@ -14,6 +14,7 @@ Favorite tools:
 # Active Projects
 
 - Maintain dated work logs in data/log.md for important workplace events, release activity, blockers, outcomes, and career-positioning evidence.
+- Use the local `career-advancement-steps` skill to generate concise, non-duplicate career advancement actions in data/steps.md from recent work evidence.
 
 # Professional Information
 
@@ -63,6 +64,7 @@ Lifestyle: Likes training in the gym and taking care of himself
 
 # Recent Updates
 
+- Created the local `career-advancement-steps` skill and generated initial career advancement steps in data/steps.md from the 2026-06-22 release/testing work log.
 - Created work log file and added the 2026-06-22 Initial Package release/testing entry.
 - Added current Volvo Trucks organization context: BSS structure, Atul, Pierre Lange, Malin, Richard, Alexander, Initial Package team members, and release manager peers.
 - Added career goals: more responsibility, higher status, external leap opportunities, internal advancement at Volvo Trucks, and promotion target from release manager for Initial Package to manager.
